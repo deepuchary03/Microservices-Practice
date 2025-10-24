@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: productservice
+
+server:
+  address: 0.0.0.0
+  port: 8083
+
+eureka:
+  instance:
+    prefer-ip-address: true
+    # optional: hard-code the IP if you want a specific address used
+    # ip-address: 192.168.1.14
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka
